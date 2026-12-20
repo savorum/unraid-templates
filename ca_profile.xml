@@ -8,6 +8,4 @@ Savorum is a free, open-source recipe manager. Import recipes, organize books, p
   <Icon>https://raw.githubusercontent.com/savorum/unraid-templates/main/icon.png</Icon>
   <WebPage>https://savorum.app/</WebPage>
   <Forum>https://savorum.app/contact/</Forum>
-  <Photo>https://savorum.app/images/library-compact.webp</Photo>
-  <Photo>https://savorum.app/images/cooking.webp</Photo>
 </CommunityApplications>

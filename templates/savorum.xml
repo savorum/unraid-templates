@@ -27,8 +27,6 @@ Remote access: https://docs.savorum.app/admin/remote-access/</Overview>
   <ReadMe>https://docs.savorum.app/admin/configure/</ReadMe>
   <TemplateURL>https://raw.githubusercontent.com/savorum/unraid-templates/main/templates/savorum.xml</TemplateURL>
   <License>AGPL-3.0-only</License>
-  <Screenshot>https://savorum.app/images/library-compact.webp</Screenshot>
-  <Screenshot>https://savorum.app/images/cooking.webp</Screenshot>
   <Config Name="Web port" Target="8080" Default="8080" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false"/>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/savorum" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="Server address" Target="SAVORUM_PUBLIC_URL" Default="" Description="Other addresses are rejected." Type="Variable" Display="always" Required="true" Mask="false"/>
